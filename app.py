@@ -14,7 +14,12 @@ def get_dw_engine(host, port, database, username, password):
         f"postgresql+psycopg2://{quote_plus(username)}:"
         f"{quote_plus(password)}@{host}:{port}/{database}"
     )
-    return create_engine(connection_url)
+
+    return create_engine(
+        connection_url,
+        connect_args={"sslmode": "require"},
+        pool_pre_ping=True
+    )
 
 
 # Page configuration
