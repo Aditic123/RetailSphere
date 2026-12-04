@@ -1,0 +1,5 @@
+Cluster,Customer_Count,Average_Recency,Average_Frequency,Average_Monetary,Customer_Segment
+0,1974,395.15,1.38,317.76,At-Risk Customers
+1,1250,28.31,3.05,855.51,Regular Customers
+2,1462,229.26,5.08,1954.2,Frequent Customers
+3,1192,27.55,19.31,10755.97,High Value Customers
